@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Arena — Discover &amp; Trailers</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="86cc16b73fa29021===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F8ED43',
+        'success': '#1A7444',
+        'on-success': '#FFFFFF',
+        'light-primary': '#00374F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#064F6E',
+        'light-on-primary-container': '#89C0E4',
+        'light-secondary': '#666000',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE43A',
+        'light-on-secondary-container': '#6A6500',
+        'light-tertiary': '#572035',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#72364C',
+        'light-on-tertiary-container': '#F1A3BB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F8F9FC',
+        'light-surface-dim': '#D9DADD',
+        'light-surface-bright': '#F8F9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3F6',
+        'light-surface-container': '#EDEEF1',
+        'light-surface-container-high': '#E7E8EB',
+        'light-surface-container-highest': '#E1E2E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DCE3EA',
+        'light-on-surface-variant': '#41484D',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#C0C7CE',
+        'light-inverse-surface': '#2E3133',
+        'light-inverse-on-surface': '#F0F1F3',
+        'light-inverse-primary': '#96CDF2',
+        'dark-primary': '#96CDF2',
+        'dark-on-primary': '#00344B',
+        'dark-primary-container': '#064F6E',
+        'dark-on-primary-container': '#89C0E4',
+        'dark-secondary': '#E3D92E',
+        'dark-on-secondary': '#353200',
+        'dark-secondary-container': '#C6BD00',
+        'dark-on-secondary-container': '#4F4B00',
+        'dark-tertiary': '#FFB0C9',
+        'dark-on-tertiary': '#531E32',
+        'dark-tertiary-container': '#72364C',
+        'dark-on-tertiary-container': '#F1A3BB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111416',
+        'dark-on-background': '#E1E2E5',
+        'dark-surface': '#111416',
+        'dark-surface-dim': '#111416',
+        'dark-surface-bright': '#37393C',
+        'dark-surface-container-lowest': '#0C0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#282A2D',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E1E2E5',
+        'dark-surface-variant': '#41484D',
+        'dark-on-surface-variant': '#C0C7CE',
+        'dark-outline': '#8A9298',
+        'dark-outline-variant': '#41484D',
+        'dark-inverse-surface': '#E1E2E5',
+        'dark-inverse-on-surface': '#2E3133',
+        'dark-inverse-primary': '#286484',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bebas Neue"', 'sans-serif'],
+        'headline': ['"Bebas Neue"', 'sans-serif'],
+        'title': ['"Contrail One"', 'sans-serif'],
+        'body': ['"Contrail One"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'card-hover': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Contrail+One&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-screen flex flex-col">
+
+  <!-- Shared App Shell Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-xl">
+        <a href="DiscoverHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMpwvTI_7kSS1V-5677CcBmcOOv0XmnCjGI1vTBFNNs16D2sRzoQCzJnU44C_LScgwWkf2BXZPhOm1tYPydeT-4NZwPE9xJajdK8RcQnOvXVVWYfPQBzzjoSVW7HnET2vzrgJRh6R1vs-pfQvYskcxiEiE94jWAgOrlX7jyrcj0bOq4U1uO_wYxAZ0G2VenxIDcngvtTSNThiOQsI1H_B1cq0rj-5a67R0z2xe59c5ChfxKtdgXFPDag" alt="Movie Arena logo" class="w-10 h-10 rounded object-cover border border-light-outline-variant" data-stitch-original-src="47245c1bfc8d4f2e===../../images/movie_arena_logo.jpg">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tracking-wide">MOVIE ARENA</span>
+        </a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-sm">
+          <a href="DiscoverHome.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span data-design-text-token="label-lg">Discover</span>
+          </a>
+          <a href="../movie-detail/MovieDetail.html" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Trailers &amp; Watch</span>
+          </a>
+          <a href="../offline-downloads/OfflineDownloads.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Downloads</span>
+            <span data-design-text-token="label-md" class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md tabular-nums">3</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-gutter-md flex-1 justify-end">
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault()" class="flex items-center w-full max-w-sm rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-xs focus-within:border-light-primary focus-within:bg-light-surface-container-lowest transition-colors duration-state-change">
+          <input id="catalog-search" type="search" aria-label="Search movies and trailers" placeholder="Search films, trailers, directors..." class="w-full bg-transparent border-none focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant p-0">
+          <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center p-gutter-xs rounded-full text-light-primary hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+        </form>
+
+        <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">TR</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-section">
+
+    <!-- Section 1: Two-Column Featured Double Bill -->
+    <section aria-labelledby="double-bill-heading" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase">Tonight&#39;s Double Bill</span>
+          <h1 id="double-bill-heading" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface">
+            Watch Trailers, Stream &amp; Download
+          </h1>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+          Curated festival premieres and international cinema ready for instant 4K streaming or compact offline travel downloads.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Spotlight 1: Solaris Drift -->
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-md bg-light-surface-container-high aspect-video">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIfogvugT_TXjcr9Dqt65HIJM7Wq2dYB0E3l8SPc7QbGa_Pj26u-LlHjQLWCE03rqTT7N6w3LJHI_3SnqVfqBvLKte6nTn80B9Yq2zr6hzZWEdFcKgFoGH3YJ7Qv_htdTDRv1GIVUld6AXobj-CcWosqBMokgiJK0Eb05C3i78rAWdivm-HrIPi9nCDPnmOr4MAk6W-dkI9lmVgVZkYTPLRVi8go7aw9aq10l_P9bx8894LsWmPsAOCKKHSA" alt="Solaris Drift orbital observatory still" class="w-full h-full object-cover" data-stitch-original-src="81b497ea994b02d4===../../images/still_solaris_drift.jpg">
+              <div class="absolute top-3 left-3 flex items-center gap-gutter-xs">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">4K HDR</span>
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums">TRAILER 02:18</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Solaris Drift</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums shrink-0">2025 · 2h 08m · 1.8 GB</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Dir. Elena Rostova — An orbital cartographer intercepts a decades-old distress signal from a decommissioned relay station.
+              </p>
+            </div>
+          </div>
+          <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openTrailerModal(&#39;Solaris Drift&#39;, &#39;02:18&#39;, &#39;../../images/still_solaris_drift.jpg&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+              <span data-design-text-token="label-lg">Watch Trailer</span>
+            </button>
+            <a href="../movie-detail/MovieDetail.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Stream or Download</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Spotlight 2: The Last Projectionist -->
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative overflow-hidden rounded-md bg-light-surface-container-high aspect-video">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvlzLmHhRTArIhfhi558_txYIsb5O3SRi6IPC5lw7D0UNg7llyvzoaSsGzKEb0e-qq3WuBZPNgCacwGs0lkmJ3fqMbafKlrkXDjBdKMqbA4_S1SoYJ8yYx95Pm_wcGZvgJxmWAaTOa4pEEKiMThEm6EuulTZ__yg6vo08lXhXIKGhQpv_pzi5ra7Vmn9aO_wAC3MkzcQJrmdEwU4qtczJmUjbR-yAOf8EiA3ivyroRBX1E5jF5-xS2FcwjxVjkNWvfMg" alt="The Last Projectionist 35mm cinema beam still" class="w-full h-full object-cover" data-stitch-original-src="34add4d131990389===../../images/still_last_projectionist.jpg">
+              <div class="absolute top-3 left-3 flex items-center gap-gutter-xs">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md">FESTIVAL PICK</span>
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums">TRAILER 01:54</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">The Last Projectionist</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums shrink-0">2025 · 1h 52m · 1.4 GB</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Dir. Mateo Vance — A lifelong booth operator races to restore a missing 35mm print before his historic theater closes.
+              </p>
+            </div>
+          </div>
+          <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openTrailerModal(&#39;The Last Projectionist&#39;, &#39;01:54&#39;, &#39;../../images/still_last_projectionist.jpg&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+              <span data-design-text-token="label-lg">Watch Trailer</span>
+            </button>
+            <a href="../movie-detail/MovieDetail.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Stream or Download</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Filter Chips + Catalog Grid -->
+    <section aria-labelledby="catalog-heading" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="catalog-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Streaming &amp; Offline Catalog
+          </h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Filter by genre or travel-ready download format.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Genre filters">
+          <button type="button" data-filter="all" aria-pressed="true" onclick="filterCatalog(&#39;all&#39;, this)" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">All Films</span>
+          </button>
+          <button type="button" data-filter="sci-fi" aria-pressed="false" onclick="filterCatalog(&#39;sci-fi&#39;, this)" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Sci-Fi</span>
+          </button>
+          <button type="button" data-filter="thriller" aria-pressed="false" onclick="filterCatalog(&#39;thriller&#39;, this)" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Thriller</span>
+          </button>
+          <button type="button" data-filter="drama" aria-pressed="false" onclick="filterCatalog(&#39;drama&#39;, this)" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Drama</span>
+          </button>
+          <button type="button" data-filter="offline" aria-pressed="false" onclick="filterCatalog(&#39;offline&#39;, this)" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">download_done</span>
+            <span data-design-text-token="label-md">Offline Ready</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="movie-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Card 1: Solaris Drift -->
+        <article data-genre="sci-fi offline" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="movie-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="block overflow-hidden rounded-md bg-light-surface-container-high aspect-[2/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmR0RculVi5P09C_CKmVeDVZyaWoTrZLzX5TLcS81GfycG3A_YRbr0Q5ovetSZ8j3RVbTt7YFzJTY-8VK59xcfIp3IUC1Ipe9fozh2rJ7uh88suxw5uDcKc35G9S1xeF9S3Cem0miLA6ceZ6IHflILPKYUhQ6BaW8Z1QArYQIfDEHniL-3vO4g5_BN5SzgkH0PeyqPamnZ08wx-2pSoC_Qx824unhdyf3tvujv3DwGFm-n6JWTq8FZgywfF3KL" alt="Solaris Drift movie poster" class="w-full h-full object-cover" data-stitch-original-src="43ff59e3915c8e5e===../../images/poster_solaris_drift.jpg">
+            </a>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">SCI-FI · 4K</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">1.8 GB</span>
+              </div>
+              <a href="../movie-detail/MovieDetail.html" class="hover:underline">
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Solaris Drift</h3>
+              </a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2h 08m · Trailer 02:18</p>
+            </div>
+          </div>
+          <footer class="flex items-center gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span data-design-text-token="label-lg">Stream</span>
+            </a>
+            <a href="../offline-downloads/OfflineDownloads.html" aria-label="Download Solaris Drift" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download_done</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 2: Glass Meridian -->
+        <article data-genre="thriller" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="movie-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="block overflow-hidden rounded-md bg-light-surface-container-high aspect-[2/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDM9AxU_t_-JqmarkEmjTKhkGFJu0qRA3In0ojHwRSvz2UdmsAgvqzXwHSw8uiiyn2qt6s2_qcMUWHkvufkAIqcxM7cAXnJ9BIGZgU6RLb-hpRcD2fyamBiFx_Kfs43qLaZD6R0xaleRbf_gp1DaZ9AnGJ4DJQ8fwe9PiTFn2jAYJD3PXsVKmMlVm02kwOKEItUbOn5NuXmNcyyLE4u3yxatIa7Av1tP4TsCAQOeCV-USiCXIKHAgYSUfnaI2TFUQ" alt="Glass Meridian movie poster" class="w-full h-full object-cover" data-stitch-original-src="b290d3e9d5d5f5b7===../../images/poster_glass_meridian.jpg">
+            </a>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">THRILLER · 1080p</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">1.6 GB</span>
+              </div>
+              <a href="../movie-detail/MovieDetail.html" class="hover:underline">
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Glass Meridian</h3>
+              </a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1h 58m · Trailer 02:14</p>
+            </div>
+          </div>
+          <footer class="flex items-center gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span data-design-text-token="label-lg">Stream</span>
+            </a>
+            <a href="../offline-downloads/OfflineDownloads.html" aria-label="Download Glass Meridian" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 3: Harbor of Echoes -->
+        <article data-genre="drama offline" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="movie-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="block overflow-hidden rounded-md bg-light-surface-container-high aspect-[2/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_4SUr6lxDRvaoPJFBm6ruQHAg6eoVK7k-PFMgUdV3QClmFuwhhPVlw6F2TpCe46b4CmciZXrvWs34u_qz1kEiSw0vO5nnDaIu-2rXxsZVcGc10dQtsdRZSbOHyeNEVk8NHuEzbgYS5VLrjcuKyEs1Ly42N1AcAKXwPq0VU-KIRi6TvfOtiMweWgITrOj5_8y7vIwqKK9NyQMHQ0PjEQYNRBc5Sh2ZOWCH9gCaVi5YALZoigwE6yqHYhilKGwS" alt="Harbor of Echoes movie poster" class="w-full h-full object-cover" data-stitch-original-src="0c4f9114d807799f===../../images/poster_harbor_echoes.jpg">
+            </a>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">DRAMA · 720p</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">890 MB</span>
+              </div>
+              <a href="../movie-detail/MovieDetail.html" class="hover:underline">
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Harbor of Echoes</h3>
+              </a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1h 54m · Trailer 01:46</p>
+            </div>
+          </div>
+          <footer class="flex items-center gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span data-design-text-token="label-lg">Stream</span>
+            </a>
+            <a href="../offline-downloads/OfflineDownloads.html" aria-label="Download Harbor of Echoes" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download_done</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Card 4: Neon Courtyard -->
+        <article data-genre="thriller" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="movie-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="block overflow-hidden rounded-md bg-light-surface-container-high aspect-[2/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLutTgyWlX8fCPoGJZ42ixmbIrFYBgbRQPBoh1mrD3bhzLjtrEU8dBC4yMtvg4Gmu7HZpDyLX2MvN0_vA3Kl8ScIVdBSmT_IpUKPHJPhEUzJpGnZj06wwHIlb2hEnQH6MqeaokORvU14t9Bow-CKmw2BX8V9VXYhRrpWMkkttFXjRKu2-ld_OPHkgzeDT84m0Gmi1hS7fUX7F_S4vDQRX5Gxykj1PMc2HjK7GWa39EGUIBFHsfiVjT7o6vX-6uiw" alt="Neon Courtyard movie poster" class="w-full h-full object-cover" data-stitch-original-src="09655888706b62e2===../../images/poster_neon_courtyard.jpg">
+            </a>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">THRILLER · 4K</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">2.1 GB</span>
+              </div>
+              <a href="../movie-detail/MovieDetail.html" class="hover:underline">
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Neon Courtyard</h3>
+              </a>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2h 04m · Trailer 02:05</p>
+            </div>
+          </div>
+          <footer class="flex items-center gap-gutter-sm">
+            <a href="../movie-detail/MovieDetail.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span data-design-text-token="label-lg">Stream</span>
+            </a>
+            <a href="../offline-downloads/OfflineDownloads.html" aria-label="Download Neon Courtyard" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Inline Trailer Preview Modal -->
+  <div id="trailer-modal" hidden role="dialog" aria-modal="true" aria-labelledby="trailer-modal-title" class="fixed inset-0 z-50 bg-light-inverse-surface/80 flex items-center justify-center p-gutter-lg">
+    <div class="w-full max-w-3xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">OFFICIAL TRAILER</span>
+          <h3 id="trailer-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Solaris Drift</h3>
+        </div>
+        <button type="button" onclick="closeTrailerModal()" aria-label="Close trailer" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="relative overflow-hidden rounded-lg bg-light-inverse-surface aspect-video">
+        <img id="trailer-modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDIfogvugT_TXjcr9Dqt65HIJM7Wq2dYB0E3l8SPc7QbGa_Pj26u-LlHjQLWCE03rqTT7N6w3LJHI_3SnqVfqBvLKte6nTn80B9Yq2zr6hzZWEdFcKgFoGH3YJ7Qv_htdTDRv1GIVUld6AXobj-CcWosqBMokgiJK0Eb05C3i78rAWdivm-HrIPi9nCDPnmOr4MAk6W-dkI9lmVgVZkYTPLRVi8go7aw9aq10l_P9bx8894LsWmPsAOCKKHSA" alt="Trailer preview frame" class="w-full h-full object-cover opacity-90" data-stitch-original-src="81b497ea994b02d4===../../images/still_solaris_drift.jpg">
+        <div class="absolute inset-0 flex items-center justify-center">
+          <button type="button" aria-label="Play trailer video" class="w-16 h-16 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shadow-md">
+            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+          </button>
+        </div>
+        <div class="absolute bottom-3 left-3 right-3 rounded-full bg-light-surface-container-lowest px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">00:42 / <span id="trailer-modal-duration">02:18</span></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">1080p HD · Subtitles ON</span>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm">
+        <a href="../movie-detail/MovieDetail.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+          <span data-design-text-token="label-lg">Open Full Film &amp; Downloads</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared App Shell Footer -->
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">MOVIE ARENA</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Stream trailers &amp; download films for offline travel.</span>
+      </div>
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">4K HDR · DRM-Free Travel Packs</span>
+    </div>
+  </footer>
+
+  <script>
+    function filterCatalog(genre, btn) {
+      document.querySelectorAll('.filter-chip').forEach(function(chip) {
+        chip.setAttribute('aria-pressed', 'false');
+        chip.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change';
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change';
+
+      document.querySelectorAll('.movie-card').forEach(function(card) {
+        var genres = card.getAttribute('data-genre') || '';
+        card.hidden = genre !== 'all' && genres.indexOf(genre) === -1;
+      });
+    }
+
+    function openTrailerModal(title, duration, imgSrc) {
+      document.getElementById('trailer-modal-title').textContent = title;
+      document.getElementById('trailer-modal-duration').textContent = duration;
+      document.getElementById('trailer-modal-img').src = imgSrc;
+      document.getElementById('trailer-modal').hidden = false;
+    }
+
+    function closeTrailerModal() {
+      document.getElementById('trailer-modal').hidden = true;
+    }
+  </script>
+
+
+</body></html>

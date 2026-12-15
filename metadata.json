@@ -1,0 +1,6 @@
+{
+  "name": "Movie Arena",
+  "description": "Discover festival films, stream trailers in 4K HDR, and download movies for offline travel playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

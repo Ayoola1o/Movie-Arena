@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Colors */
+  --color-accent: #F8ED43;
+  --color-success: #1A7444;
+  --color-on-success: #FFFFFF;
+
+  --color-light-primary: #00374F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #064F6E;
+  --color-light-on-primary-container: #89C0E4;
+
+  --color-light-secondary: #666000;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #EFE43A;
+  --color-light-on-secondary-container: #6A6500;
+
+  --color-light-tertiary: #572035;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #72364C;
+  --color-light-on-tertiary-container: #F1A3BB;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F8F9FC;
+  --color-light-on-background: #191C1E;
+  --color-light-surface: #F8F9FC;
+  --color-light-surface-dim: #D9DADD;
+  --color-light-surface-bright: #F8F9FC;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F3F6;
+  --color-light-surface-container: #EDEEF1;
+  --color-light-surface-container-high: #E7E8EB;
+  --color-light-surface-container-highest: #E1E2E5;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-variant: #DCE3EA;
+  --color-light-on-surface-variant: #41484D;
+  --color-light-outline: #71787E;
+  --color-light-outline-variant: #C0C7CE;
+  --color-light-inverse-surface: #2E3133;
+  --color-light-inverse-on-surface: #F0F1F3;
+  --color-light-inverse-primary: #96CDF2;
+
+  /* Spacing Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  /* Border Radius Tokens */
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Font Families */
+  --font-display: "Bebas Neue", sans-serif;
+  --font-headline: "Bebas Neue", sans-serif;
+  --font-title: "Contrail One", sans-serif;
+  --font-body: "Contrail One", sans-serif;
+  --font-label: "Spline Sans Mono", monospace;
+
+  /* Type Scale */
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: 0.5px;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: 0.25px;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: 0.5px;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: 0.25px;
+
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: 0.25px;
+
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--letter-spacing: 0.25px;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+
+  /* Transitions */
+  --transition-duration-state-change: 100ms;
+  --transition-duration-card-hover: 150ms;
+  --transition-duration-surface-enter: 250ms;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --spacing-page-margin: 16px;
+  }
+}
